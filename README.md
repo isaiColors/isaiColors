@@ -148,6 +148,16 @@ Desarrollo de aplicaciones web, interfaces responsivas y soluciones digitales, i
 
 ---
 
+## `🐍 contribution_activity`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/isaiColors/isaiColors/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+
+</div>
+
+---
+
 ## `soft_skills`
 
 <div align="center">
